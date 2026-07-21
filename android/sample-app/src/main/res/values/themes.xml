@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.MessengerSample" parent="Theme.AppCompat.Light.DarkActionBar" />
+    <!-- Compose draws the UI and MaterialTheme owns the colors, so the app only
+         needs a bare no-action-bar host theme (no AppCompat dependency). -->
+    <style name="Theme.MessengerSample" parent="android:Theme.Material.Light.NoActionBar" />
 </resources>
